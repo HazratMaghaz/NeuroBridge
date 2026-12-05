@@ -23,6 +23,12 @@
 > [!IMPORTANT]
 > **NeuroBridge is retrospective research software, not a diagnostic application.** It studies *TCGA-GBM versus TCGA-LGG project-group separation* using **already prepared, patient-matched features**. It does not infer a clinical diagnosis from a raw slide or sequencing file.
 
+## Associated manuscript
+
+**A Bidirectional Multimodal Deep Learning Framework for CNS Tumors: Bridging Histopathology and Gene-Expression Profiles under Missing-Modality Conditions**
+
+Submitted to BMC Bioinformatics (Springer Nature) on 24 November 2026; publisher notification on 26 November 2026 indicated entry into the peer-review stage. Acceptance and publication have not been confirmed. The software archive DOI below identifies the code release, not the manuscript.
+
 ## At a glance
 
 NeuroBridge provides a small command-line interface around corrected research analysis scripts. The public repository is intentionally **source-only**: no patient records, raw whole-slide images, trained weights, or historical predictions are distributed.
